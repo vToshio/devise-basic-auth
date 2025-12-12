@@ -54,4 +54,4 @@ end
 gem "devise", "~> 4.9"
 gem "rails-i18n", "~> 7.0"
 
-gem "slim-rails", "~> 3.7"
+gem "slim-rails", "~> 4.0"
